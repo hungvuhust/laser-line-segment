@@ -1,0 +1,11 @@
+laserline:
+  ros__parameters:
+    frame_id: "laser"
+    scan_topic: "scan"
+    frequency: 40.0
+    show_lines: true
+    least_thresh: 0.03
+    min_line_length: 0.6
+    predict_distance: 0.1
+    seed_line_points: 6
+    min_line_points: 10
